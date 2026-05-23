@@ -64,14 +64,14 @@ export GOOGLE_API_KEY=your_key_here
 http://localhost:8080/api/distance
 
 ## 📁 Project Structure
-//
+```
 src/
 ├── controller/     # REST API endpoints
 ├── service/        # Business logic
 ├── repository/     # Database layer
 ├── model/          # Entity classes
 └── config/         # App configuration
-//
+```
 ## 🔮 Future Improvements
 
 - [ ] Add Redis for distributed caching
